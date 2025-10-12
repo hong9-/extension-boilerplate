@@ -1,10 +1,8 @@
 import React from 'react'
 import { createRoot } from 'react-dom/client'
 import '../popup/styles.css'
+import Tabpanel from '../components/Tabpanel'
 
-function App() {
-  return <div className="p-4">Hello Tabpanel</div>
-}
-
-const root = createRoot(document.getElementById('root')!)
-root.render(<App />)
+const container = document.getElementById('root') as HTMLElement
+const root = createRoot(container)
+root.render(<Tabpanel />)

@@ -17,15 +17,15 @@
   the iteration process.
 -->
 
-**Language/Version**: TypeScript (ESM modules), target modern Node.js for dev tools (v18+)  
-**Primary Dependencies**: Vite, React, Tailwind CSS, shadcn/ui (component conventions), Biome (format/lint), TypeScript  
-**Storage**: N/A for boilerplate (artifacts written to `dist/`)  
-**Testing**: Not in initial scope (unit tests optional)  
-**Target Platform**: Chrome extension (Manifest V3 assumed)  
-**Project Type**: Web frontend (extension UI) — single package at repo root  
-**Performance Goals**: Fast dev iteration; small production bundle for popup (prefer code-splitting where possible)  
-**Constraints**: Must support Chrome extension dev reloading workflow (fast refresh or file-watch friendly build outputs)  
-**Scale/Scope**: Boilerplate for popup and tabpanel UI only; background/service worker and content scripts out of scope for initial scaffold
+**Language/Version**: [e.g., Python 3.11, Swift 5.9, Rust 1.75 or NEEDS CLARIFICATION]  
+**Primary Dependencies**: [e.g., FastAPI, UIKit, LLVM or NEEDS CLARIFICATION]  
+**Storage**: [if applicable, e.g., PostgreSQL, CoreData, files or N/A]  
+**Testing**: [e.g., pytest, XCTest, cargo test or NEEDS CLARIFICATION]  
+**Target Platform**: [e.g., Linux server, iOS 15+, WASM or NEEDS CLARIFICATION]
+**Project Type**: [single/web/mobile - determines source structure]  
+**Performance Goals**: [domain-specific, e.g., 1000 req/s, 10k lines/sec, 60 fps or NEEDS CLARIFICATION]  
+**Constraints**: [domain-specific, e.g., <200ms p95, <100MB memory, offline-capable or NEEDS CLARIFICATION]  
+**Scale/Scope**: [domain-specific, e.g., 10k users, 1M LOC, 50 screens or NEEDS CLARIFICATION]
 
 ## Constitution Check
 
@@ -91,26 +91,8 @@ ios/ or android/
 └── [platform-specific structure: feature modules, UI flows, platform tests]
 ```
 
-**Structure Decision**: Single frontend package at repository root with the following layout:
-
-```
-src/
-├── popup/
-│   ├── index.html
-│   └── main.tsx
-├── tabpanel/
-│   ├── index.html
-│   └── main.tsx
-├── background/
-│   └── (optional background/service worker files)
-dist/
-manifest.json
-package.json
-tsconfig.json
-vite.config.js
-```
-
-This keeps the extension UI sources in `src/` and outputs in `dist/` for loading as a Chrome extension.
+**Structure Decision**: [Document the selected structure and reference the real
+directories captured above]
 
 ## Complexity Tracking
 
