@@ -1,16 +1,16 @@
-import React from 'react'
-import Button from './ui/Button'
+import type React from "react";
+import Button from "./ui/Button";
 
-let Header: React.FC | null = null
+let Header: React.FC | null = null;
 try {
   // page-specific header may exist at src/popup/components/PopupHeader.tsx
   // during build this path will be resolved; if not present, fallback is used
   // (this try/catch is only to keep the example robust in different build setups)
   // eslint-disable-next-line @typescript-eslint/no-var-requires
   // @ts-ignore
-  Header = require('../popup/components/PopupHeader').default
+  Header = require("../popup/components/PopupHeader").default;
 } catch (e) {
-  Header = null
+  Header = null;
 }
 
 export default function Popup() {
@@ -22,5 +22,5 @@ export default function Popup() {
         <Button>Click me</Button>
       </div>
     </div>
-  )
+  );
 }

@@ -8,7 +8,7 @@
     "test:watch": "vitest --watch",
     "build": "vite build",
     "build:watch": "vite build --watch",
-    "format": "biome format",
+    "format": "biome format --fix",
     "check": "biome check"
   },
   "devDependencies": {

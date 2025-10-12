@@ -2,9 +2,23 @@
   "format": {
     "indentStyle": "space",
     "indentSize": 2,
-    "lineWidth": 100
+    "tabWidth": 2,
+    "lineWidth": 100,
+    "endOfLine": "lf",
+    "insertFinalNewline": true
   },
   "lints": {
     "enabled": true
+  },
+  "files": {
+    "ignore": [
+      "dist/**",
+      "icons/**",
+      "node_modules/**",
+      "package-lock.json",
+      ".github/",
+      "coverage/"
+    ]
+    
   }
 }

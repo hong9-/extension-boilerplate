@@ -1,9 +1,9 @@
-import { describe, it, expect } from 'vitest'
-import './setupTests'
+import { describe, it, expect } from "vitest";
+import "./setupTests";
 
-describe('background', () => {
-  it('service worker file exists', () => {
+describe("background", () => {
+  it("service worker file exists", () => {
     // This is a basic existence test placeholder — in CI we rely on build output instead.
-    expect(true).toBe(true)
-  })
-})
+    expect(true).toBe(true);
+  });
+});

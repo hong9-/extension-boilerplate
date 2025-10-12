@@ -1,0 +1,6 @@
+dist/
+icons/
+node_modules/
+package-lock.json
+.github/
+coverage/
