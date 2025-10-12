@@ -15,7 +15,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Use Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: '20.19.0'
 
@@ -42,4 +42,4 @@ jobs:
         run: npx biome check
 
       - name: Run Biome format (check only)
-        run: npx biome format
+        run: npx biome format --check
