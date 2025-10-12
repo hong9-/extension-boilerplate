@@ -27,7 +27,7 @@ jobs:
       - name: Run Biome format check
         run: |
           npm run check
-          npm run format -- --check
+          npx biome format --check
       - name: Build
         run: npm run build
       - name: Run tests
