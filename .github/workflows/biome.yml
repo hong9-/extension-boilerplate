@@ -42,4 +42,4 @@ jobs:
         run: npx biome check
 
       - name: Run Biome format (check only)
-        run: npx biome format --check
+        run: npx biome format
