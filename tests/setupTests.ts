@@ -1,5 +1,3 @@
-// biome-ignore
-
 import "@testing-library/jest-dom";
 
 // Provide a minimal, overridable `chrome` mock for jsdom tests.
