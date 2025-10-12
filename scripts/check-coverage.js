@@ -1,5 +1,5 @@
-const fs = require("fs");
-const path = require("path");
+const fs = require("node:fs");
+const path = require("node:path");
 
 // Minimal coverage threshold checker that reads v8 JSON report emitted by Vitest
 // Vitest (v8 provider) writes coverage to coverage/v8/coverage-final.json by default
