@@ -1,3 +1,11 @@
+import React from 'react';
+import { render, screen } from '@testing-library/react';
+import Tabpanel from '../src/components/Tabpanel';
+
+test('Tabpanel renders', () => {
+  render(<Tabpanel />);
+  expect(document.body).toBeTruthy();
+});
 import React from "react";
 import { render, screen } from "@testing-library/react";
 import Tabpanel from "../src/components/Tabpanel";
