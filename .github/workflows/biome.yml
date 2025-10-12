@@ -1,0 +1,45 @@
+name: Biome format & lint
+
+on:
+  push:
+    branches: [ main, '001-google-extension-biolerplate', '**' ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  biome:
+    name: Biome check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Use Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20.19.0'
+
+      - name: Cache node modules
+        uses: actions/cache@v4
+        with:
+          path: |
+            **/node_modules
+            ~/.npm
+          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json', '**/yarn.lock', '**/pnpm-lock.yaml') }}
+          restore-keys: |
+            ${{ runner.os }}-node-
+
+      - name: Install dependencies
+        run: |
+          if [ -f package-lock.json ]; then npm ci; elif [ -f yarn.lock ]; then yarn --frozen-lockfile; elif [ -f pnpm-lock.yaml ]; then npm i -g pnpm && pnpm i; else npm i; fi
+
+      - name: Install Biome
+        run: |
+          # Prefer local dev dependency if present, otherwise install global biome
+          if npm list @biomejs/biome --depth=0 >/dev/null 2>&1; then echo "Biome is already installed as a dev dependency"; else npm i -D @biomejs/biome; fi
+
+      - name: Run Biome check
+        run: npx biome check
+
+      - name: Run Biome format (check only)
+        run: npx biome format
