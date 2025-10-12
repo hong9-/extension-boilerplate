@@ -53,6 +53,7 @@
 - **FR-004**: 프로젝트 루트에 `.gitignore`가 있어야 하며, `node_modules/`와 `dist/`가 반드시 포함되어야 한다.
 - **FR-005**: 소스 파일(특히 manifest에 명시된 JS/TS)은 제공된 빌드 설정을 통해 번들링 가능해야 하며, 빌드 구성 파일이 포함되어야 한다.
 - **FR-006**: Biome 설정 파일(`.biomerc` 또는 `biome.config.*`)이 루트에 위치하고, `format`/`check` 스크립트를 `package.json`에 정의해야 한다.
+ - **FR-006**: Biome 설정 파일(`.biomerc` 또는 `biome.config.*`)이 루트에 위치하고, `format`/`check` 스크립트를 `package.json`에 정의해야 한다. `format` 스크립트는 자동 적용 모드(`biome format --apply`)로 구성한다.
 - **FR-007**: 패키지 매니저 스크립트로 `dev`, `build`, `format`, `check`(biome 기반)를 제공해야 한다.
 - **FR-004**: `manifest.json` 파일이 루트 또는 확장 빌드 위치에 존재하고, 기본 필수 필드를 포함해야 한다(예: name, version, manifest_version, action/permissions 등).
 - **FR-005**: 프로젝트 루트에 `.gitignore`가 있어야 하며, `node_modules/`와 `dist/`가 반드시 포함되어야 한다.
@@ -108,5 +109,11 @@
 
 1. 이 사양을 검토하여 명확하지 않은 부분(예: Manifest 세부 권한 목록, CI 환경)을 확정합니다.
 2. `/speckit.plan`을 실행하여 구현 계획(디렉터리 구조, 상세 작업 목록)을 생성합니다
+
+## Clarifications
+
+### Session 2025-10-12
+
+- Q: Should the `format` script in `package.json` automatically apply formatting changes to files, or only check and report issues? → A: Automatically apply formatting (`biome format --apply`)
 
 ```
