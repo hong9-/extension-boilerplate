@@ -1,8 +1,5 @@
-// biome-ignore-file -- this file intentionally uses global test shims that Biome may
-// otherwise complain about; ignore it for format/lint checks.
-//
-// The directive above is used to avoid Biome false-positives in test setup code.
-//
+/* biome-ignore-file */
+
 import "@testing-library/jest-dom";
 
 // Provide a minimal, overridable `chrome` mock for jsdom tests.
