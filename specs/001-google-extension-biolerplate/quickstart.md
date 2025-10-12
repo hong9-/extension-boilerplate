@@ -1,3 +1,27 @@
+# Quickstart (개발자용 요약)
+
+1. 설치
+
+```bash
+npm install
+```
+
+2. 개발 서버
+
+```bash
+npm run dev
+```
+
+3. 빌드
+
+```bash
+npm run build
+```
+
+4. 확장 로드
+
+- Chrome/Edge 확장관리자에서 `dist/` 폴더를 로드합니다.
+- 아이콘은 루트의 `icons/` 폴더를 참조합니다.
 # Quickstart — Local Development
 
 1. Install dependencies:
