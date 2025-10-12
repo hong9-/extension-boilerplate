@@ -1,4 +1,4 @@
-/* biome-disable lint/suspicious/noExplicitAny */
+// biome-ignore
 
 import "@testing-library/jest-dom";
 
