@@ -2,9 +2,14 @@ name: CI
 
 on:
   push:
-    branches: [ main, master, 'feat/*', '001-*', '002-*', '**' ]
+    # Limit push triggers to common branch patterns to avoid firing on every ref
+    branches: [ main, master, 'feat/*', '001-*', '002-*' ]
   pull_request:
     branches: [ main, master ]
+
+permissions:
+  # read-only access for workflow to checkout and upload artifacts
+  contents: read
 
 jobs:
   build-and-test:
@@ -24,7 +29,8 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-node-
       - name: Install dependencies
-        run: npm ci
+        # prefer offline and skip audit/fund to speed up CI installs
+        run: npm ci --prefer-offline --no-audit --no-fund
       - name: Run Biome format check
         run: npm run check
       - name: Build
