@@ -1,4 +1,5 @@
 import React from 'react'
+import Button from './ui/Button'
 
 let Header: React.FC | null = null
 try {
@@ -17,7 +18,9 @@ export default function Popup() {
     <div className="p-4">
       {Header ? <Header /> : <h1 className="text-lg font-semibold">Popup</h1>}
       <p className="mt-2 text-sm text-gray-600">This is a sample popup component.</p>
-      <button className="mt-4 px-3 py-1 bg-blue-500 text-white rounded">Click me</button>
+      <div className="mt-4">
+        <Button>Click me</Button>
+      </div>
     </div>
   )
 }

@@ -1,4 +1,5 @@
 import React from 'react'
+import Button from './ui/Button'
 
 let Header: React.FC | null = null
 try {
@@ -17,6 +18,9 @@ export default function Tabpanel() {
       <div className="mt-4">
         <label className="block text-sm">Example input</label>
         <input className="mt-1 p-2 border rounded w-full" placeholder="Type something" />
+        <div className="mt-2">
+          <Button variant="ghost">Submit</Button>
+        </div>
       </div>
     </div>
   )
