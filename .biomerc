@@ -1,0 +1,10 @@
+{
+  "format": {
+    "indentStyle": "space",
+    "indentSize": 2,
+    "lineWidth": 100
+  },
+  "lints": {
+    "enabled": true
+  }
+}

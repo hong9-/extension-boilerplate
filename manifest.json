@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Extension Boilerplate",
+  "version": "0.1.0",
+  "description": "Boilerplate for Chrome extension with React + Vite",
+  "action": {
+    "default_popup": "dist/popup/index.html"
+  },
+  "permissions": [],
+  "background": {
+    "service_worker": "dist/background.js"
+  }
+}
