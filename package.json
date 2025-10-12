@@ -9,7 +9,8 @@
     "build": "vite build",
     "build:watch": "vite build --watch",
     "format": "biome format --fix",
-    "check": "biome check"
+    "check": "biome check",
+    "coverage:check": "node ./scripts/check-coverage.js"
   },
   "devDependencies": {
     "@biomejs/biome": "^1.0.0",
