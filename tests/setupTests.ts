@@ -1,4 +1,4 @@
-/* biome-ignore-file */
+/* biome-disable */
 
 import "@testing-library/jest-dom";
 
