@@ -5,11 +5,11 @@ import Tabpanel from "../src/components/Tabpanel";
 
 describe("Tabpanel component", () => {
   it("renders header, input and ghost button", () => {
-  render(<Tabpanel />);
-  const heading = screen.getByRole('heading', { name: /Tab Panel/i });
-  expect(heading).toBeInTheDocument();
-  expect(screen.getByLabelText(/Example input/i)).toBeInTheDocument();
-  expect(screen.getByText(/Submit/i)).toBeInTheDocument();
+    render(<Tabpanel />);
+    const heading = screen.getByRole("heading", { name: /Tab Panel/i });
+    expect(heading).toBeInTheDocument();
+    expect(screen.getByLabelText(/Example input/i)).toBeInTheDocument();
+    expect(screen.getByText(/Submit/i)).toBeInTheDocument();
   });
 });
 describe("Tabpanel", () => {

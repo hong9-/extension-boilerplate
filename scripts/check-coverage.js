@@ -1,9 +1,9 @@
-const fs = require('fs');
-const path = require('path');
+const fs = require("fs");
+const path = require("path");
 
 // Minimal coverage threshold checker that reads v8 JSON report emitted by Vitest
 // Vitest (v8 provider) writes coverage to coverage/v8/coverage-final.json by default
-const COVERAGE_PATH = path.resolve(process.cwd(), 'coverage', 'v8', 'coverage-final.json');
+const COVERAGE_PATH = path.resolve(process.cwd(), "coverage", "v8", "coverage-final.json");
 const MIN_LINES = Number(process.env.COVERAGE_LINES || 50);
 
 if (!fs.existsSync(COVERAGE_PATH)) {
@@ -11,7 +11,7 @@ if (!fs.existsSync(COVERAGE_PATH)) {
   process.exit(0);
 }
 
-const raw = fs.readFileSync(COVERAGE_PATH, 'utf8');
+const raw = fs.readFileSync(COVERAGE_PATH, "utf8");
 const data = JSON.parse(raw);
 
 // Compute overall lines coverage
@@ -29,7 +29,7 @@ for (const file of Object.keys(data)) {
 const percent = totalLines === 0 ? 100 : (coveredLines / totalLines) * 100;
 console.log(`Lines coverage: ${percent.toFixed(2)}% (threshold ${MIN_LINES}%)`);
 if (percent < MIN_LINES) {
-  console.error('Coverage threshold not met');
+  console.error("Coverage threshold not met");
   process.exit(2);
 }
 process.exit(0);
