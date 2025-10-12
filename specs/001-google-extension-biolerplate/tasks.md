@@ -106,18 +106,21 @@ T010 — [US3] Add Biome config and scripts
 - Actions:
   - Add Biome config with sensible defaults (line width, quotes: single/double per project style) and enable `format` and `check` scripts in `package.json` (`biome format --apply`, `biome check`).
   - [P] Run `npm run check` locally and fix any immediate issues.
+  - Status: [X] Completed (biome.json present; `npm run check` passed locally)
 
 T011 — [US3] CI workflow for lint/format and tests
 - Files: `.github/workflows/ci.yml`, `.github/workflows/biome.yml`
 - Actions:
   - Add CI jobs: `biome check`, `build-and-test` (install, build, test), `component-tests` (fast unit tests).
   - Ensure Node version in workflow matches project requirements (Node >=20.19.0 if Vite plugin needs it).
+  - Status: [X] Completed (CI workflows present; `biome.yml` updated for setup-node v5)
 
 T012 — [US3] Ensure `.gitignore` and manifest presence
 - Files: `.gitignore`, `manifest.json`
 - Actions:
   - Confirm `.gitignore` contains `node_modules/` and `dist/`.
   - Confirm `manifest.json` required fields (name, version, manifest_version, action) exist.
+  - Status: [X] Completed (verified manifest and .gitignore)
 
 ---
 
