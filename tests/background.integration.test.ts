@@ -1,3 +1,4 @@
+/* biome-disable lint/suspicious/noExplicitAny */
 import "./setupTests";
 import { describe, it, expect, vi } from "vitest";
 
