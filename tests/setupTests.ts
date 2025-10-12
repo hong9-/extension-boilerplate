@@ -1,4 +1,4 @@
-/* biome-disable */
+/* biome-disable lint/suspicious/noExplicitAny */
 
 import "@testing-library/jest-dom";
 
@@ -19,3 +19,5 @@ if (typeof globalThis.chrome === "undefined") {
     },
   };
 }
+
+/* biome-enable lint/suspicious/noExplicitAny */
